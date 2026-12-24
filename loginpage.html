@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        h1{
+            font-size: 50px;
+        }
+        main{
+            width: 100%;
+            height: 97vh;
+            display: flex;
+        }
+        .left{
+            width: 50%;
+            background: linear-gradient(to bottom right, rgb(133, 133, 228),rgba(0, 0, 255, 0.707));
+            display: flex;
+            align-items: center;
+            color: white;
+            font-family: sans-serif;
+        }
+        p{
+            font-size: x-small;
+            margin-top: 10%;
+        }
+        .title{
+            padding: 7%;
+            width: 60%;
+        }
+        .right{
+            /* background-color: aqua; */
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            width: 60%;
+            height: 60vh;
+            /* border:1px solid brown; */
+        }
+        .inpudata{
+            display: flex;
+            flex-direction: column;
+            padding: 2%;
+        }
+        input[type="email"],input[type="password"]{
+            width: 80%;
+            height: 30px;
+            border-radius: 10px;
+            border: 1px solid rgb(133, 133, 228);
+
+        }
+        input:focus{
+            box-shadow: 3px 3px 20px 0px rgb(0 0 255 / 27%);
+            border: 1px solid rgb(133, 133, 228);
+        }
+        input[type="checkbox"]{
+            width: 10px;
+        }
+        .remember{
+            font-size: x-small   
+        }
+        .remembergroup div{
+            display: flex;
+            gap: 4px;
+
+        }
+        .remembergroup{
+            display: flex;
+            gap: 4px;
+            justify-content: space-between;
+        }
+        a{
+            font-size: x-small;
+            margin-left: 20px;
+        }
+        .btnsection{
+            width: 100%;
+        }
+        .btnsection button{
+            width: 100%;
+            border-radius: 7px;
+            border:none;
+            background-color: rgba(51, 51, 216, 0.966);
+            height: 28px;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <main>
+        <div class="left">
+            <div class="title">
+                <h1>🚀</h1>
+                <h3>Welcome Back!</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Excepturi rem culpa voluptates porro placeat modi  autem amet.</p>
+            </div>
+
+        </div>
+        <div class="right">
+            <form action="">
+                <div class="top">
+                    <h4>Sing in</h4>
+                    <p>Enter Details bellow</p>
+                </div>
+                <div class="mid">
+                    <div class="inpudata">
+                        <label for="">Email Address</label>
+                        <input type="email" name="" id="">
+                        <label for="">Password</label>
+                        <input type="password" name="" id="">
+                    </div>
+                    
+                </div>
+                <div class="bottom">
+                    <div class="remembergroup">
+                        <div>
+                            <input type="checkbox" name="" id="">
+                            <label for="" class="remember"> Remember me</label>
+
+                        </div>
+                        <a href="">Forgot Password</a>
+                    </div>
+
+                    <div class="btnsection">
+                        <button>Login</button>
+                    </div>
+                    
+
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
